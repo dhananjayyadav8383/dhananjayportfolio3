@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DHANANJAY KUMAR YADAV | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Portfolio of DHANANJAY KUMAR YADAV" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="avatar" aria-label="Profile photo placeholder">
+        <img src="profile.jpg" alt="Profile photo" onerror="this.style.display='none'; this.parentElement.classList.add('avatar-placeholder')" />
+      </div>
+      <div class="brand-text">
+        <div class="name">DHANANJAY KUMAR YADAV</div>
+        <div class="role">Frontend / Web Developer</div>
+      </div>
+    </div>
+
+    <nav aria-label="Primary">
+      <a class="nav-link" href="index.html" aria-current="page">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Building clean, fast, and accessible web experiences.</h1>
+        <p>
+          This is a simple 4-page portfolio with a strict palette (max 3 colors). Update the text and
+          replace <code>profile.jpg</code> later.
+        </p>
+        <div class="cta">
+          <a class="btn" href="projects.html">View Projects</a>
+          <a class="btn btn-ghost" href="contact.html">Contact</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Highlights">
+        <h2>Highlights</h2>
+        <ul>
+          <li>Responsive layouts</li>
+          <li>Semantic HTML + accessible UI</li>
+          <li>Performance-minded styling</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="grid" aria-label="Quick links">
+      <article class="card">
+        <h3>About</h3>
+        <p>Short bio, skills, and what you enjoy building.</p>
+        <a class="link" href="about.html">Go to About →</a>
+      </article>
+      <article class="card">
+        <h3>Projects</h3>
+        <p>Case studies and links to selected work.</p>
+        <a class="link" href="projects.html">Go to Projects →</a>
+      </article>
+      <article class="card">
+        <h3>Contact</h3>
+        <p>Reach out via email and social links.</p>
+        <a class="link" href="contact.html">Go to Contact →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> DHANANJAY KUMAR YADAV</div>
+    <div class="footer-note">3-color palette: ink / accent / surface</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+

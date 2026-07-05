@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | DHANANJAY KUMAR YADAV</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="avatar" aria-label="Profile photo">
+        <img src="profile.jpg" alt="Profile photo" onerror="this.style.display='none'; this.parentElement.classList.add('avatar-placeholder')" />
+      </div>
+      <div class="brand-text">
+        <div class="name">DHANANJAY KUMAR YADAV</div>
+        <div class="role">Frontend / Web Developer</div>
+      </div>
+    </div>
+
+    <nav aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="projects.html" aria-current="page">Projects</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="section-title">
+        <h1>Projects</h1>
+        <p>
+          Add your projects below. Each project can include a short description and links.
+        </p>
+      </div>
+
+      <div class="projects">
+        <article class="card project">
+          <h2>Portfolio Website</h2>
+          <p>
+            A clean, responsive portfolio with a strict color palette and semantic HTML.
+          </p>
+          <div class="meta">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">Accessibility</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="index.html">Live Page</a>
+            <a class="btn btn-ghost" href="#">GitHub</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <h2>Landing Page UI</h2>
+          <p>
+            A marketing landing page layout focusing on typography, spacing, and performance.
+          </p>
+          <div class="meta">
+            <span class="badge">Layout</span>
+            <span class="badge">Responsive</span>
+            <span class="badge">UX</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="#">Live Page</a>
+            <a class="btn btn-ghost" href="#">GitHub</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <h2>Form & Validation Demo</h2>
+          <p>
+            A small demo showing client-side form validation patterns and good UX messaging.
+          </p>
+          <div class="meta">
+            <span class="badge">Forms</span>
+            <span class="badge">JS</span>
+            <span class="badge">A11y</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="#">Live Page</a>
+            <a class="btn btn-ghost" href="#">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> DHANANJAY KUMAR YADAV</div>
+    <div class="footer-note">Strict palette (max 3 colors)</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+

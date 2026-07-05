@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | DHANANJAY KUMAR YADAV</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="avatar" aria-label="Profile photo">
+        <img src="profile.jpg" alt="Profile photo" onerror="this.style.display='none'; this.parentElement.classList.add('avatar-placeholder')" />
+      </div>
+      <div class="brand-text">
+        <div class="name">DHANANJAY KUMAR YADAV</div>
+        <div class="role">Frontend / Web Developer</div>
+      </div>
+    </div>
+
+    <nav aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html" aria-current="page">About</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="section-title">
+        <h1>About</h1>
+        <p>Replace this text with your story, skills, and learning goals.</p>
+      </div>
+
+      <div class="two-col">
+        <article class="card">
+          <h2>Bio</h2>
+          <p>
+            I’m DHANANJAY KUMAR YADAV. I enjoy building responsive user interfaces, clean layouts, and
+            easy-to-maintain frontends.
+          </p>
+          <p>
+            I focus on semantic HTML, accessible patterns, and performance-friendly design.
+          </p>
+        </article>
+
+        <aside class="card">
+          <h2>Skills</h2>
+          <ul class="bullets">
+            <li>HTML5 / Semantic markup</li>
+            <li>CSS (Flexbox, Grid)</li>
+            <li>JavaScript</li>
+            <li>Accessibility basics</li>
+          </ul>
+          <div class="chips" aria-label="Skill keywords">
+            <span class="chip">UI</span>
+            <span class="chip">Performance</span>
+            <span class="chip">A11y</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="card">
+        <h2>What I’m working on</h2>
+        <p>
+          Add your current projects and goals here—e.g., building a portfolio, learning React/Next.js,
+          improving animations, or writing better component patterns.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> DHANANJAY KUMAR YADAV</div>
+    <div class="footer-note">Strict palette (max 3 colors)</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
